@@ -3,22 +3,12 @@ If you want to change or extend the implementation of PCM2JavaKey, you have to c
 
 The development set up involves three steps in which you prepare an Eclipse IDE, import the plug-in code, and run a new Eclipse that has the plug-ins installed.
 ### Prepare Development Eclipse
-If you already have set up an Eclipse for [PCM2Prolog](https://github.com/KASTEL-SCBS/PCM2JProlog), then you can directly reuse and skip the following preparation, but we recommend to create a new empty workspace for PCM2Java4KeY.
-* Download and run a clean [**Neon2** Release of the **Eclipse** IDE for Java and **DSL Developers*](https://www.eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/neon2). Do not use another Eclipse Package, i.e. also not the one for Java developers.
-* Install Eclipse **OCL 6.0.1** using the Eclipse Marketplace
-  * Help - Eclipse Marketplace ... - Search for "OCL"
-* Install **Palladio 4.0** from the [Palladio Simulator nightly builds site](https://sdqweb.ipd.kit.edu/eclipse/palladiosimulator/nightly/)
-  * Help - Install New Software...- Add...
-  * Select at least **all "Palladio Bench Core Features"** and the **"MDSD Profiles"** feature of the "Palladio Supporting Features" category 
-* Install EMF Profiles from the [update site](http://www.modelversioning.org/emf-profiles-updatesite/)
-  * Help - Install New Software... - Add...
-  * (This step is necessary because the feature "MDSD Profiles" of Palladio only depends on those features of EMF Profiles that are necessary to use existing and pre-installed profiles but not the features that are needed to create, modify and use new profiles.)
+Set up an [Eclipse to use PCM2Java4Key](https://github.com/KASTEL-SCBS/PCM2Java4KeY) and create a new empty workspace for the development of PCM2Java4KeY.
 
 ### Clone Repository and Import Projects
-* Clone the [PCM2Java4KeY repository](https://github.com/KASTEL-SCBS/PCM2Java4Key) **and its submodules** and import all Eclipse plug-in projects (aka bundles) in it into your workspace
+* Clone the [PCM2Java4KeY repository](https://github.com/KASTEL-SCBS/PCM2Java4Key) and import all Eclipse plug-in projects (aka bundles) in it into your workspace
   * both can be done at once in Eclipse
     * right-click in the Package Explorer - Import - Git - Projects from Git - Clone URI
-    * make sure you check the box "Clone submodules" in the wizard
     * as you do not need to import the feature projects you can either set the scope of the wizard to the folder "bundles" in the "Working Tree" or you deselect these projects from the list (but importing the feature projects too will not do any harm)
 
 ### Run new Eclipse with Confidentiality Specification and Code Generation Support
