@@ -16,7 +16,7 @@ Set up an [Eclipse to use PCM2Java4Key](https://github.com/KASTEL-SCBS/PCM2Java4
       * [Palladio](http://www.palladio-simulator.com) and
       * [Ecore2Txt](https://github.com/kit-sdq/Ecore2Txt) which depends on
         * [SDQ-Commons](https://github.com/kit-sdq/SDQ-Commons) which depends on 
-          * [XAnnotations] (https://github.com/kit-sdq/XAnnotations)
+          * [XAnnotations](https://github.com/kit-sdq/XAnnotations)
     * [Confidentiality4CBSE](https://github.com/KASTEL-SCBS/Confidentiality4CBSE) (which adds no new dependency as it only depends on SDQ-Commons and Palladio)
 
 ### Run new Eclipse with Confidentiality Specification and Code Generation Support
